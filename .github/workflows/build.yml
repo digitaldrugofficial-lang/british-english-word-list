@@ -16,7 +16,7 @@ jobs:
       - name: Download the latest LetterCracker word list
         run: |
           curl -fsSL -A "Mozilla/5.0 (compatible; word-list-build)" \
-            https://lettercracker.co.uk/wp-content/uploads/2026/10/lettercracker-uk-words-v2.txt \
+            https://lettercracker.co.uk/wp-content/uploads/2026/12/lettercracker-uk-words-v3.txt \
             | tr -d '\r' | grep -E '^[A-Z]{3,15}$' > words.txt
           test "$(wc -l < words.txt)" -gt 50000
           rm -rf by-length && mkdir by-length
